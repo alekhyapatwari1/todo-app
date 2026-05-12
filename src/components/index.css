@@ -1,0 +1,13 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+input {
+  padding: 8px;
+  width: 70%;
+}
+
+button {
+  padding: 8px;
+}
